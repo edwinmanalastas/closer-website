@@ -7,7 +7,7 @@ export const metadata = {
 
 export default function PrivacyPolicy() {
   return (
-    <LegalLayout title="Privacy Policy" lastUpdated="May 2026">
+    <LegalLayout title="Privacy Policy" lastUpdated="December 2026">
       <section>
         <h2 className="text-xl font-semibold text-foreground mb-4">
           1. Introduction
@@ -193,7 +193,9 @@ export default function PrivacyPolicy() {
           <li>
             <strong className="text-foreground">Send notifications</strong> —
             deliver push notifications for messages, proximity alerts when
-            someone nearby goes live, and pairing updates (basis: your consent).
+            someone nearby goes live, pairing updates, and reminders for
+            scheduled community events such as Closer Thursdays (basis: your
+            consent).
             All notifications are functional and service-related. We do not
             send marketing or promotional messages. If we introduce commercial
             messages in the future, we will obtain your express consent in
@@ -426,7 +428,8 @@ export default function PrivacyPolicy() {
           </li>
           <li>
             <strong className="text-foreground">Push Notifications</strong> —
-            for messages, proximity alerts, and pairing updates
+            for messages, proximity alerts, pairing updates, and scheduled
+            event reminders
           </li>
         </ul>
 
