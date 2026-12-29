@@ -7,7 +7,7 @@ export const metadata = {
 
 export default function TermsAndConditions() {
   return (
-    <LegalLayout title="Terms and Conditions" lastUpdated="May 2026">
+    <LegalLayout title="Terms and Conditions" lastUpdated="December 2026">
       <section>
         <h2 className="text-xl font-semibold text-foreground mb-4">
           1. Introduction
@@ -340,15 +340,15 @@ export default function TermsAndConditions() {
         </p>
         <p className="mb-3">
           When you go live, your approximate location is displayed on a map to
-          nearby users. Your real-time location is only collected while you are
+          nearby users. Your real-time location is only shared while you are
           actively in a live session and is automatically deleted when you go
           offline.
         </p>
         <p>
-          Location is only collected while you are actively in a live session
-          and the app is open. Closer does not track your location in the
-          background. When you end your session, location tracking stops
-          completely. You can disable location permissions in your device
+          Location is only collected while the app is open. When you open the app
+          or go live, we also save your last known location, as described in our
+          Privacy Policy. Closer does not track your location in the background.
+          You can disable location permissions in your device
           settings at any time, though this will prevent core features from
           functioning.
         </p>

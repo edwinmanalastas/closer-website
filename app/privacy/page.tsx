@@ -90,7 +90,7 @@ export default function PrivacyPolicy() {
           2.3 Location Data
         </h3>
         <p className="mb-3">
-          We collect your real-time location{" "}
+          We collect and share your real-time location{" "}
           <strong className="text-foreground">
             only while you are actively in a live session
           </strong>
@@ -104,9 +104,8 @@ export default function PrivacyPolicy() {
         <p className="mb-3">
           The app does{" "}
           <strong className="text-foreground">not</strong> track your location in
-          the background. Location is only used while the app is open and you are
-          actively in a live session. When you end your session, location tracking
-          stops completely.
+          the background. Location is only used while the app is open. When you
+          end your live session, nearby users can no longer see your location.
         </p>
         <p className="mb-3">
           <strong className="text-foreground">During active pairing:</strong>{" "}
@@ -116,14 +115,15 @@ export default function PrivacyPolicy() {
           completion, cancellation, or timeout).
         </p>
         <p>
-          <strong className="text-foreground">Proximity notifications:</strong>{" "}
-          When you go live, your location is saved as your &ldquo;last known
-          location.&rdquo; This is used to notify nearby offline users that
-          someone has gone live within 1km of where they last went live. This
-          saved location is retained for up to 24 hours. Proximity
-          notifications are capped at 3 every 3 hours, and this counter
-          resets when you open the app. Notifications are based on where
-          you last went live, not your current location.
+          <strong className="text-foreground">Last known location:</strong>{" "}
+          When you open the app or go live, we save your location as your
+          &ldquo;last known location.&rdquo; We use it to tell you when someone
+          goes live within 1km of where you last were, for up to 24 hours, and
+          to choose your city for the list of people in your city. We keep only
+          the most recent one, until it is replaced or you delete your account.
+          It is not shown to other users in the app. Proximity notifications are
+          capped at 3 every 3 hours, and this counter resets when you open the
+          app.
         </p>
 
         <h3 className="font-medium text-foreground mt-6 mb-3">
@@ -492,9 +492,9 @@ export default function PrivacyPolicy() {
           </li>
           <li>
             <strong className="text-foreground">Last known location:</strong>{" "}
-            Stored until overwritten by a newer location update. Locations older
-            than 24 hours are considered stale and are not used for proximity
-            notifications
+            Stored until replaced by a newer one or until you delete your
+            account. Locations older than 24 hours are not used for proximity
+            notifications, but may still be used to choose your city
           </li>
           <li>
             <strong className="text-foreground">Messages:</strong> Stored while

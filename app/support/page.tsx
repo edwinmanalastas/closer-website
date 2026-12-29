@@ -86,9 +86,10 @@ export default function Support() {
               <strong className="text-foreground">Notifications</strong> — so
               you know when someone wants to meet you.{" "}
               <strong className="text-foreground">Location</strong> — so the app
-              can show who&apos;s nearby. Closer only uses your location while
-              the app is open and you&apos;ve chosen to go live. It never tracks
-              you in the background.
+              can show who&apos;s nearby and what city you&apos;re in. Closer
+              only uses your location while the app is open, and other people
+              only see it while you&apos;re live. It never tracks you in the
+              background.
             </p>
           </div>
           <div>
