@@ -144,6 +144,17 @@ export default function Support() {
           </div>
           <div>
             <h3 className="font-medium text-foreground mb-2">
+              Can people see me when I&apos;m not live?
+            </h3>
+            <p>
+              Your profile may appear in the list of people on Closer in your
+              city. It never shows your first name or exact location, and
+              nobody can message you or send a request from it. To hide yourself, go to
+              Settings and turn off &ldquo;Show My Profile.&rdquo;
+            </p>
+          </div>
+          <div>
+            <h3 className="font-medium text-foreground mb-2">
               Is my location always visible?
             </h3>
             <p>

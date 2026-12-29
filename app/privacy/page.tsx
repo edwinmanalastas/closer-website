@@ -241,8 +241,11 @@ export default function PrivacyPolicy() {
         </h3>
         <p>
           Closer uses proximity and mutual gender preferences to determine
-          which users are visible to each other on the map. This matching is
-          based on simple filters you control through your profile settings.
+          which users are visible to each other on the map and in the list of
+          people in your city. This matching is based on simple filters you
+          control through your profile settings. The city list may also favour
+          complete or recently active profiles, and profiles with clear photos
+          that we pick with the help of AI tools and review ourselves.
           We do not use profiling, AI-based scoring, or automated
           decision-making that produces legal or similarly significant effects
           on users.
@@ -267,6 +270,17 @@ export default function PrivacyPolicy() {
             — when you go live, nearby users can see your username, photos, and
             approximate location on the map. Your first name is only revealed
             when you introduce yourself in person.
+          </li>
+          <li>
+            <strong className="text-foreground">
+              With people in your city
+            </strong>{" "}
+            — even when you are not live, your profile (username, photos,
+            status, university, interests, and what you&apos;re looking for)
+            may appear in a list of people on Closer in your city. It never
+            shows your first name, age, or exact location. We choose your city
+            from your last known location or your university. You can turn this off
+            anytime in Settings.
           </li>
           <li>
             <strong className="text-foreground">
